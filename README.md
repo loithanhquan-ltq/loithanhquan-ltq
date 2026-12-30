@@ -1,6 +1,6 @@
 # Loi Thanh Quan
 
-**Senior Embedded Software Engineer | C++ | Embedded Linux | Automotive Systems**
+**Embedded Software Engineer | C++ | Embedded Linux | Automotive Systems**
 
 I'm an embedded software engineer with around 5 years of experience in software development, mainly working with C++ and Linux-based systems in the automotive industry.
 
